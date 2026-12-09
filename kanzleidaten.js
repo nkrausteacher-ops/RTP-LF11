@@ -17,11 +17,11 @@ window.RTP_DATEN = {
   "auftraege": [
     {
       "id": "a1",
-      "titel": "Willkommen in der Fristenabteilung",
+      "titel": "Willkommen in der Bescheidprüfung und Fristenkontrolle",
       "absender": "Kaspar Tipp",
       "lf": "LF 11 · Einstieg",
       "mandant": "Kanzleiintern",
-      "text": "Liebe Auszubildende,\n\nab heute unterstützt ihr unsere Fristenabteilung. Im Bereich „Steuerbescheide“ liegen die ersten Bescheide, die diese Woche bei uns eingegangen sind.\n\nIhr Auftrag:\n1. Öffnet jeden Bescheid und prüft, wann er als bekannt gegeben gilt (§ 122 Abs. 2 Nr. 1 AO, § 122a AO).\n2. Übernehmt jeden Bescheid ins Fristenkontrollbuch und kontrolliert das berechnete Fristende (§ 355 Abs. 1 AO, § 108 AO).\n3. Notiert bei jedem Bescheid, ob euch etwas auffällt, das ein Einspruch sein könnte.\n\nAntwortet mir kurz, welcher Bescheid die früheste Frist hat.",
+      "text": "Liebe Auszubildende,\n\nab heute unterstützt ihr mich bei der Bescheidprüfung und Fristenkontrolle. Im Bereich „Steuerbescheide“ liegen die ersten Bescheide, die diese Woche bei uns eingegangen sind.\n\nIhr Auftrag:\n1. Öffnet jeden Bescheid und prüft, wann er als bekannt gegeben gilt (§ 122 Abs. 2 Nr. 1 AO, § 122a AO).\n2. Übernehmt jeden Bescheid ins Fristenkontrollbuch und kontrolliert das berechnete Fristende (§ 355 Abs. 1 AO, § 108 AO).\n3. Notiert bei jedem Bescheid, ob euch etwas auffällt, das ein Einspruch sein könnte.\n\nAntwortet mir kurz, welcher Bescheid die früheste Frist hat.",
       "frist": "2026-12-18T12:00",
       "freischalten": "2026-12-01T07:30",
       "anhaenge": [

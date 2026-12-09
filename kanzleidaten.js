@@ -5,7 +5,7 @@
    Bearbeiten Sie diese Datei am besten im Portal unter "Auftragsplanung":
    Aufträge anlegen, Anhänge hinzufügen, Freischaltzeitpunkte für Auftrag
    und Musterlösung wählen, dann "Upload-Paket herunterladen" und bei
-   GitHub hochladen (kanzleidaten.js ersetzen, neue Dateien in "dateien").
+   GitHub hochladen (kanzleidaten.js ersetzen, neue Dateien wie PDFs direkt dazu).
 
    Hinweis: Die Datei ist öffentlich lesbar. Geplante Aufträge und
    Musterlösungen erscheinen erst zum Freischaltzeitpunkt im Portal;
@@ -25,7 +25,7 @@ window.RTP_DATEN = {
       "anhaenge": [
         {
           "titel": "Azubi-Leitfaden Bescheidprüfung und Fristenkontrolle",
-          "datei": "dateien/Azubi-Leitfaden_Bescheidpruefung_Fristenkontrolle.pdf"
+          "datei": "Azubi-Leitfaden_Bescheidpruefung_Fristenkontrolle.pdf"
         }
       ],
       "freischalten": "2026-12-01T07:00"
@@ -40,7 +40,7 @@ window.RTP_DATEN = {
       "anhaenge": [
         {
           "titel": "Mailbox: 5 Sprachnachrichten von Tobias Lehmann",
-          "datei": "dateien/Sprachnachrichten_Tobias_Lehmann.pdf"
+          "datei": "Sprachnachrichten_Tobias_Lehmann.pdf"
         }
       ],
       "frist": "2026-12-03T12:00",
@@ -60,7 +60,7 @@ window.RTP_DATEN = {
       "anhaenge": [
         {
           "titel": "Merkblatt Bekanntgabe und Einspruchsfrist",
-          "datei": "dateien/Merkblatt_Bekanntgabe_und_Einspruchsfrist.pdf"
+          "datei": "Merkblatt_Bekanntgabe_und_Einspruchsfrist.pdf"
         }
       ],
       "loesungAb": "2026-12-18T13:00",
@@ -242,7 +242,7 @@ window.RTP_DATEN = {
       "anhaenge": [
         {
           "titel": "Infoblatt Station 1 (PDF)",
-          "datei": "dateien/Infoblatt_Station1_Tobias_Lehmann.pdf"
+          "datei": "Infoblatt_Station1_Tobias_Lehmann.pdf"
         }
       ],
       "freischalten": "2026-12-01T07:30"
@@ -256,7 +256,7 @@ window.RTP_DATEN = {
       "anhaenge": [
         {
           "titel": "Merkblatt Bekanntgabe und Einspruchsfrist",
-          "datei": "dateien/Merkblatt_Bekanntgabe_und_Einspruchsfrist.pdf"
+          "datei": "Merkblatt_Bekanntgabe_und_Einspruchsfrist.pdf"
         }
       ]
     },
